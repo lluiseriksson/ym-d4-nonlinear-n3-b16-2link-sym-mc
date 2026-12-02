@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "ym-d4-nonlinear-n3-b16-2link-sym-mc: First Nonlinear n=2,3 L->inf Balaban Closures & O(eps^3)/O(eps^4) Pivot, Zero-Seed B_16 Strictly Breaking the Exact 2-Link Ceiling, and Live L=8 SU(3) Bridge + Ghost-Free D4_Sym_Square MC"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluís"
+    email: "editor@airr.science"
+date-released: "2026-12-02"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/ym-d4-nonlinear-n3-b16-2link-sym-mc"
